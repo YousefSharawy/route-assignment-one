@@ -1,0 +1,15 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "yousef_sharawy_c48_mon_thu_8_11_offline_assignment1.js",
+  "scripts": {
+    "start": "node yousef_sharawy_c48_mon_thu_8_11_offline_assignment1.js",
+    "dev": "node --watch yousef_sharawy_c48_mon_thu_8_11_offline_assignment1.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
